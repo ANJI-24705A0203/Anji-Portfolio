@@ -192,3 +192,37 @@ footer{border-top:1px solid var(--line);padding:36px 0;background:var(--bg)}
 }
 @media print{.nav,.to-top,.trace{display:none}}
 .reveal.in.card:hover{transform:translateY(-3px)}
+
+
+/* Internship cards - side by side */
+#internship .timeline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: none;
+}
+
+#internship .timeline > li {
+  position: relative;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+}
+
+#internship .timeline > li::before {
+  display: none;
+}
+
+#internship .timeline > li:last-child {
+  padding-bottom: 24px;
+}
+
+@media (max-width: 700px) {
+  #internship .timeline {
+    grid-template-columns: 1fr;
+  }
+}
