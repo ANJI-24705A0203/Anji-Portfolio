@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
   <symbol id="i-ev" viewBox="0 0 24 24"><path d="M3 15v-3l2-5h10l3 5h3v3M3 15h18M7 15v2M17 15v2"/><path d="M11 9l-1.5 2.5h3L11 14"/></symbol>
@@ -35,6 +36,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="top">
+  <span class="progress" id="bar" aria-hidden="true"></span>
   <div class="wrap nav-in">
     <a class="brand" href="#home" aria-label="Anji Gandla, home"><svg class="ic"><use href="#i-ev"/></svg>Anji Gandla</a>
     <nav id="menu" aria-label="Main">
@@ -53,12 +55,14 @@
       <p class="role">B.Tech Electrical and Electronics Engineering</p>
       <h1>Anji Gandla</h1>
       <p class="headline">Electrical and Electronics Engineering Student | Power Systems | Renewable Energy | MATLAB &amp; Simulink</p>
+      <p class="typed"><span class="sr-only">Interested in power systems, renewable energy, DC microgrids, battery storage and electric vehicles.</span><span aria-hidden="true">I am interested in <b id="type">power systems</b><i class="caret"></i></span></p>
       <p class="lead">I am a final-year EEE student working on how solar, fuel cells and batteries can share power in a DC microgrid. I am looking for a Graduate Engineer Trainee or fresher role in power, renewable energy or EV engineering.</p>
       <div class="btns">
         <a class="btn primary" href="#projects">View My Projects</a>
-</a>
-
+        <a class="btn" href="#contact">Contact Me</a>
       </div>
+    </div>
+  </div>
 
   <ul class="wrap facts" aria-label="Key facts">
     <li><strong>9.45</strong><span>B.Tech CGPA</span></li>
@@ -66,7 +70,6 @@
     <li><strong>2027</strong><span>Graduating</span></li>
     <li><strong>APSPDCL</strong><span>Student intern</span></li>
   </ul>
-  <svg class="trace" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30h260l12-22 14 44 14-44 14 44 12-22h240l12-22 14 44 14-44 14 44 12-22h340"/></svg>
 </section>
 
 <!-- ABOUT -->
